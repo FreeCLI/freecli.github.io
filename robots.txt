@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://openshellorg.github.io/sitemap.xml
-Sitemap: https://openshellorg.github.io/prohelp/sitemap.xml
+Sitemap: https://freecli.github.io/sitemap.xml
+Sitemap: https://freecli.github.io/prohelp/sitemap.xml
