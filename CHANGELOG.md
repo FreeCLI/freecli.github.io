@@ -1,5 +1,7 @@
 # Changelog
 
+See also: [FreeCLI Combined Changelog](https://docs.freecli.org/freecli/changelog.html).
+
 ## 2026-12-06 — Host root is freecli.github.io
 
 The repository moved to `FreeCLI/freecli.github.io`, so the organization root, `robots.txt`, `sitemap.xml`, and README links now use `freecli.github.io`.
